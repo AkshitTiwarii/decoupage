@@ -4,8 +4,6 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/decoupage"><img alt="npm version" src="https://img.shields.io/npm/v/decoupage?style=flat-square&labelColor=15463a&color=f6c445"></a>
-  <a href="https://www.npmjs.com/package/decoupage"><img alt="npm downloads per month" src="https://img.shields.io/npm/dm/decoupage?style=flat-square&labelColor=15463a&color=f6c445"></a>
-  <a href="https://bundlephobia.com/package/decoupage"><img alt="minified and gzipped size" src="https://img.shields.io/bundlephobia/minzip/decoupage?style=flat-square&labelColor=15463a&color=f6c445&label=min%2Bgzip"></a>
   <a href="https://github.com/AkshitTiwarii/decoupage/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-f6c445?style=flat-square&labelColor=15463a"></a>
   <a href="https://github.com/AkshitTiwarii/decoupage/tree/main/types"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-f6c445?style=flat-square&labelColor=15463a&logo=typescript&logoColor=white"></a>
   <a href="https://github.com/AkshitTiwarii/decoupage/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/decoupage?style=flat-square&labelColor=15463a&color=f6c445"></a>
