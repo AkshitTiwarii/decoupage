@@ -1,0 +1,86 @@
+{
+  "name": "decoupage",
+  "version": "0.1.0",
+  "description": "Paper pieces for the web. Tape, sticky notes, instant photos, stamps, tickets and 300 more ready-made scrapbook pieces as framework-free web components.",
+  "type": "module",
+  "main": "./dist/decoupage.js",
+  "module": "./dist/decoupage.js",
+  "types": "./types/index.d.ts",
+  "unpkg": "./dist/decoupage.global.js",
+  "jsdelivr": "./dist/decoupage.global.js",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./dist/decoupage.js"
+    },
+    "./react": {
+      "types": "./types/react.d.ts",
+      "import": "./dist/react.js"
+    },
+    "./meta": {
+      "types": "./types/meta.d.ts",
+      "import": "./dist/meta.js"
+    },
+    "./global": "./dist/decoupage.global.js",
+    "./custom-elements.json": "./custom-elements.json",
+    "./html-data.json": "./html-data.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src",
+    "types",
+    "custom-elements.json",
+    "html-data.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "sideEffects": true,
+  "customElements": "custom-elements.json",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test test/pieces.test.js",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "scrapbook",
+    "web-components",
+    "custom-elements",
+    "paper",
+    "washi-tape",
+    "sticky-note",
+    "polaroid",
+    "sticker",
+    "handmade",
+    "collage",
+    "ui",
+    "css",
+    "react",
+    "vue",
+    "svelte",
+    "zero-dependency"
+  ],
+  "author": "Akshit Tiwari (https://akshittiwari.cv)",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.2",
+    "jsdom": "^25.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitTiwarii/decoupage.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AkshitTiwarii/decoupage/issues"
+  },
+  "homepage": "https://github.com/AkshitTiwarii/decoupage#readme"
+}

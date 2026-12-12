@@ -1,0 +1,6332 @@
+{
+  "version": 1.1,
+  "tags": [
+    {
+      "name": "dc-paper",
+      "description": "A sheet of paper that holds any content. Each side can have its own edge, and the edge is drawn from the seed.",
+      "attributes": [
+        {
+          "name": "material",
+          "description": "What the sheet is made of.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "newsprint"
+            },
+            {
+              "name": "manila"
+            },
+            {
+              "name": "legal"
+            },
+            {
+              "name": "blueprint"
+            },
+            {
+              "name": "carbon"
+            },
+            {
+              "name": "cardboard"
+            },
+            {
+              "name": "vellum"
+            },
+            {
+              "name": "parchment"
+            },
+            {
+              "name": "black"
+            }
+          ]
+        },
+        {
+          "name": "rule",
+          "description": "The printed ruling on the sheet.",
+          "values": [
+            {
+              "name": "plain"
+            },
+            {
+              "name": "lined"
+            },
+            {
+              "name": "grid"
+            },
+            {
+              "name": "dot"
+            },
+            {
+              "name": "graph"
+            },
+            {
+              "name": "isometric"
+            },
+            {
+              "name": "ledger"
+            },
+            {
+              "name": "cornell"
+            },
+            {
+              "name": "checklist"
+            },
+            {
+              "name": "music"
+            }
+          ]
+        },
+        {
+          "name": "edges",
+          "description": "The edge used on all four sides.",
+          "values": [
+            {
+              "name": "cut"
+            },
+            {
+              "name": "torn"
+            },
+            {
+              "name": "ripped"
+            },
+            {
+              "name": "deckle"
+            },
+            {
+              "name": "pinked"
+            },
+            {
+              "name": "scalloped"
+            },
+            {
+              "name": "perforated"
+            },
+            {
+              "name": "wavy"
+            },
+            {
+              "name": "spiral"
+            }
+          ]
+        },
+        {
+          "name": "top",
+          "description": "The edge of the top side only.",
+          "values": [
+            {
+              "name": "cut"
+            },
+            {
+              "name": "torn"
+            },
+            {
+              "name": "ripped"
+            },
+            {
+              "name": "deckle"
+            },
+            {
+              "name": "pinked"
+            },
+            {
+              "name": "scalloped"
+            },
+            {
+              "name": "perforated"
+            },
+            {
+              "name": "wavy"
+            },
+            {
+              "name": "spiral"
+            }
+          ]
+        },
+        {
+          "name": "right",
+          "description": "The edge of the right side only.",
+          "values": [
+            {
+              "name": "cut"
+            },
+            {
+              "name": "torn"
+            },
+            {
+              "name": "ripped"
+            },
+            {
+              "name": "deckle"
+            },
+            {
+              "name": "pinked"
+            },
+            {
+              "name": "scalloped"
+            },
+            {
+              "name": "perforated"
+            },
+            {
+              "name": "wavy"
+            },
+            {
+              "name": "spiral"
+            }
+          ]
+        },
+        {
+          "name": "bottom",
+          "description": "The edge of the bottom side only.",
+          "values": [
+            {
+              "name": "cut"
+            },
+            {
+              "name": "torn"
+            },
+            {
+              "name": "ripped"
+            },
+            {
+              "name": "deckle"
+            },
+            {
+              "name": "pinked"
+            },
+            {
+              "name": "scalloped"
+            },
+            {
+              "name": "perforated"
+            },
+            {
+              "name": "wavy"
+            },
+            {
+              "name": "spiral"
+            }
+          ]
+        },
+        {
+          "name": "left",
+          "description": "The edge of the left side only.",
+          "values": [
+            {
+              "name": "cut"
+            },
+            {
+              "name": "torn"
+            },
+            {
+              "name": "ripped"
+            },
+            {
+              "name": "deckle"
+            },
+            {
+              "name": "pinked"
+            },
+            {
+              "name": "scalloped"
+            },
+            {
+              "name": "perforated"
+            },
+            {
+              "name": "wavy"
+            },
+            {
+              "name": "spiral"
+            }
+          ]
+        },
+        {
+          "name": "holes",
+          "description": "Punches three binder holes along one side.",
+          "values": [
+            {
+              "name": "left"
+            },
+            {
+              "name": "top"
+            }
+          ]
+        },
+        {
+          "name": "margin",
+          "description": "Draws the red margin line of a school notebook.",
+          "valueSet": "v"
+        },
+        {
+          "name": "fold",
+          "description": "Folds one corner over.",
+          "values": [
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            }
+          ]
+        },
+        {
+          "name": "stack",
+          "description": "The number of sheets lying underneath.",
+          "values": [
+            {
+              "name": "0"
+            },
+            {
+              "name": "1"
+            },
+            {
+              "name": "2"
+            },
+            {
+              "name": "3"
+            },
+            {
+              "name": "4"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-note",
+      "description": "A sticky note with a curl at the bottom and a shadow that shows it lifting off the page.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The printed style of the note.",
+          "values": [
+            {
+              "name": "sticky"
+            },
+            {
+              "name": "lined"
+            },
+            {
+              "name": "grid"
+            },
+            {
+              "name": "dot"
+            },
+            {
+              "name": "index"
+            },
+            {
+              "name": "memo"
+            }
+          ]
+        },
+        {
+          "name": "curl",
+          "description": "How the bottom edge lifts away from the page.",
+          "values": [
+            {
+              "name": "soft"
+            },
+            {
+              "name": "corner"
+            },
+            {
+              "name": "lifted"
+            },
+            {
+              "name": "none"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-pad",
+      "description": "A pad of sheets. Each child is one sheet, and a click tears the top one away.",
+      "attributes": [
+        {
+          "name": "loop",
+          "description": "Puts a torn sheet at the back of the pad so the pad never runs out.",
+          "valueSet": "v"
+        },
+        {
+          "name": "label",
+          "description": "The name read to screen readers."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-card",
+      "description": "A small printed card, such as a postcard back, a library due-date slip or a recipe card.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The kind of card.",
+          "values": [
+            {
+              "name": "postcard"
+            },
+            {
+              "name": "library"
+            },
+            {
+              "name": "recipe"
+            },
+            {
+              "name": "business"
+            },
+            {
+              "name": "flash"
+            },
+            {
+              "name": "place"
+            }
+          ]
+        },
+        {
+          "name": "heading",
+          "description": "The printed heading. Each kind has its own default."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-tape",
+      "description": "A strip of tape with torn ends. Put it inside another piece with the at attribute and it holds that piece down.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The material of the tape.",
+          "values": [
+            {
+              "name": "washi"
+            },
+            {
+              "name": "masking"
+            },
+            {
+              "name": "paper"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "painter"
+            },
+            {
+              "name": "magic"
+            },
+            {
+              "name": "clear"
+            },
+            {
+              "name": "duct"
+            },
+            {
+              "name": "electrical"
+            }
+          ]
+        },
+        {
+          "name": "pattern",
+          "description": "The print on the tape.",
+          "values": [
+            {
+              "name": "plain"
+            },
+            {
+              "name": "stripes"
+            },
+            {
+              "name": "pinstripe"
+            },
+            {
+              "name": "candy"
+            },
+            {
+              "name": "dots"
+            },
+            {
+              "name": "confetti"
+            },
+            {
+              "name": "grid"
+            },
+            {
+              "name": "gingham"
+            },
+            {
+              "name": "tartan"
+            },
+            {
+              "name": "checker"
+            },
+            {
+              "name": "crosshatch"
+            },
+            {
+              "name": "dashes"
+            },
+            {
+              "name": "zigzag"
+            },
+            {
+              "name": "hazard"
+            },
+            {
+              "name": "ruler"
+            }
+          ]
+        },
+        {
+          "name": "ends",
+          "description": "How the two ends were cut.",
+          "values": [
+            {
+              "name": "torn"
+            },
+            {
+              "name": "cut"
+            },
+            {
+              "name": "pinked"
+            }
+          ]
+        },
+        {
+          "name": "length",
+          "description": "The length as a CSS size."
+        },
+        {
+          "name": "width",
+          "description": "The width as a CSS size."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-flag",
+      "description": "A page flag that sticks out past the edge of the piece it marks.",
+      "attributes": [
+        {
+          "name": "shape",
+          "description": "The shape of the free end.",
+          "values": [
+            {
+              "name": "flag"
+            },
+            {
+              "name": "arrow"
+            },
+            {
+              "name": "chevron"
+            },
+            {
+              "name": "round"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-tab",
+      "description": "An index tab that sits outside the edge of a sheet, like the dividers in a ring binder.",
+      "attributes": [
+        {
+          "name": "shape",
+          "description": "The shape of the tab.",
+          "values": [
+            {
+              "name": "round"
+            },
+            {
+              "name": "square"
+            },
+            {
+              "name": "angled"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-ribbon",
+      "description": "A stitched ribbon in four shapes: a banner, a bookmark, a corner sash and a prize rosette.",
+      "attributes": [
+        {
+          "name": "shape",
+          "description": "The shape of the ribbon.",
+          "values": [
+            {
+              "name": "banner"
+            },
+            {
+              "name": "bookmark"
+            },
+            {
+              "name": "corner"
+            },
+            {
+              "name": "rosette"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-divider",
+      "description": "A horizontal rule made of paper, tape or thread. It fills the width it is given.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "What the divider is made of.",
+          "values": [
+            {
+              "name": "torn"
+            },
+            {
+              "name": "tape"
+            },
+            {
+              "name": "perforated"
+            },
+            {
+              "name": "stitch"
+            },
+            {
+              "name": "zigzag"
+            },
+            {
+              "name": "wave"
+            },
+            {
+              "name": "cut"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-photo",
+      "description": "A photo print. Without a picture it draws a small landscape from the seed, so a layout never looks empty.",
+      "attributes": [
+        {
+          "name": "src",
+          "description": "The address of the picture. A photo booth strip takes up to four, separated by spaces."
+        },
+        {
+          "name": "alt",
+          "description": "A description of the picture for people who cannot see it."
+        },
+        {
+          "name": "frame",
+          "description": "The kind of print.",
+          "values": [
+            {
+              "name": "polaroid"
+            },
+            {
+              "name": "noir"
+            },
+            {
+              "name": "square"
+            },
+            {
+              "name": "mini"
+            },
+            {
+              "name": "wide"
+            },
+            {
+              "name": "print"
+            },
+            {
+              "name": "deckle"
+            },
+            {
+              "name": "scallop"
+            },
+            {
+              "name": "torn"
+            },
+            {
+              "name": "cameo"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "film"
+            },
+            {
+              "name": "booth"
+            },
+            {
+              "name": "postcard"
+            }
+          ]
+        },
+        {
+          "name": "tone",
+          "description": "A colour treatment for the picture.",
+          "values": [
+            {
+              "name": "none"
+            },
+            {
+              "name": "mono"
+            },
+            {
+              "name": "sepia"
+            },
+            {
+              "name": "faded"
+            },
+            {
+              "name": "warm"
+            },
+            {
+              "name": "cool"
+            },
+            {
+              "name": "vivid"
+            }
+          ]
+        },
+        {
+          "name": "caption",
+          "description": "A handwritten caption. The caption slot does the same job."
+        },
+        {
+          "name": "fit",
+          "description": "How the picture fills its window.",
+          "values": [
+            {
+              "name": "cover"
+            },
+            {
+              "name": "contain"
+            }
+          ]
+        },
+        {
+          "name": "develop",
+          "description": "Lets the picture appear slowly, like an instant print.",
+          "valueSet": "v"
+        },
+        {
+          "name": "aged",
+          "description": "Yellows the paper and darkens the corners.",
+          "valueSet": "v"
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-corners",
+      "description": "Photo corners that hold whatever you put inside, the way an album page does.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The shape of each corner.",
+          "values": [
+            {
+              "name": "triangle"
+            },
+            {
+              "name": "strip"
+            },
+            {
+              "name": "round"
+            }
+          ]
+        },
+        {
+          "name": "only",
+          "description": "A list of the corners to draw, such as \"top-left bottom-right\"."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-frame",
+      "description": "A frame around any content, from a gallery mat to a strip of tape on each corner.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The kind of frame.",
+          "values": [
+            {
+              "name": "mat"
+            },
+            {
+              "name": "wood"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "black"
+            },
+            {
+              "name": "tape"
+            },
+            {
+              "name": "stitched"
+            },
+            {
+              "name": "scallop"
+            },
+            {
+              "name": "deckle"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-pin",
+      "description": "A pin with a shadow. Place it with the at attribute and it pins the piece it sits inside.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The kind of pin.",
+          "values": [
+            {
+              "name": "push"
+            },
+            {
+              "name": "ball"
+            },
+            {
+              "name": "tack"
+            },
+            {
+              "name": "needle"
+            },
+            {
+              "name": "magnet"
+            },
+            {
+              "name": "nail"
+            },
+            {
+              "name": "flag"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-clip",
+      "description": "A paper clip, binder clip, clothes peg or bulldog clip that grips the edge of a piece.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The kind of clip.",
+          "values": [
+            {
+              "name": "paper"
+            },
+            {
+              "name": "binder"
+            },
+            {
+              "name": "peg"
+            },
+            {
+              "name": "bulldog"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-fastener",
+      "description": "The small hardware: staples, brass brads, eyelets, stitches, sewing buttons and safety pins.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The kind of fastener.",
+          "values": [
+            {
+              "name": "staple"
+            },
+            {
+              "name": "brad"
+            },
+            {
+              "name": "eyelet"
+            },
+            {
+              "name": "stitch"
+            },
+            {
+              "name": "cross"
+            },
+            {
+              "name": "button"
+            },
+            {
+              "name": "safety"
+            }
+          ]
+        },
+        {
+          "name": "length",
+          "description": "The length of a staple, a row of stitches or a safety pin, as a CSS size."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-seal",
+      "description": "A wax seal with drips drawn from the seed, a gold foil seal, or a blind emboss pressed into the paper.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The kind of seal.",
+          "values": [
+            {
+              "name": "wax"
+            },
+            {
+              "name": "foil"
+            },
+            {
+              "name": "emboss"
+            }
+          ]
+        },
+        {
+          "name": "ribbon",
+          "description": "Adds two ribbon tails underneath.",
+          "valueSet": "v"
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-sticker",
+      "description": "A die-cut sticker with a white border. The diecut shape wraps a border around any emoji, text or image.",
+      "attributes": [
+        {
+          "name": "shape",
+          "description": "The shape of the sticker.",
+          "values": [
+            {
+              "name": "dot"
+            },
+            {
+              "name": "square"
+            },
+            {
+              "name": "star"
+            },
+            {
+              "name": "heart"
+            },
+            {
+              "name": "burst"
+            },
+            {
+              "name": "flower"
+            },
+            {
+              "name": "ring"
+            },
+            {
+              "name": "hex"
+            },
+            {
+              "name": "diamond"
+            },
+            {
+              "name": "triangle"
+            },
+            {
+              "name": "shield"
+            },
+            {
+              "name": "drop"
+            },
+            {
+              "name": "moon"
+            },
+            {
+              "name": "bolt"
+            },
+            {
+              "name": "plus"
+            },
+            {
+              "name": "check"
+            },
+            {
+              "name": "arrow"
+            },
+            {
+              "name": "diecut"
+            }
+          ]
+        },
+        {
+          "name": "finish",
+          "description": "The surface of the sticker.",
+          "values": [
+            {
+              "name": "matte"
+            },
+            {
+              "name": "gloss"
+            },
+            {
+              "name": "foil"
+            },
+            {
+              "name": "holo"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-label",
+      "description": "A small label, from an embossed label-maker strip to a name badge.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The kind of label.",
+          "values": [
+            {
+              "name": "embossed"
+            },
+            {
+              "name": "typed"
+            },
+            {
+              "name": "masking"
+            },
+            {
+              "name": "file"
+            },
+            {
+              "name": "name"
+            },
+            {
+              "name": "price"
+            },
+            {
+              "name": "caution"
+            },
+            {
+              "name": "airmail"
+            }
+          ]
+        },
+        {
+          "name": "heading",
+          "description": "The big word on a name badge."
+        },
+        {
+          "name": "sub",
+          "description": "The small line on a name badge."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-tag",
+      "description": "A tag with a punched hole and a loop of string.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The shape of the tag.",
+          "values": [
+            {
+              "name": "luggage"
+            },
+            {
+              "name": "gift"
+            },
+            {
+              "name": "price"
+            },
+            {
+              "name": "round"
+            },
+            {
+              "name": "key"
+            },
+            {
+              "name": "arrow"
+            }
+          ]
+        },
+        {
+          "name": "string",
+          "description": "What hangs from the hole. Each kind has its own default.",
+          "values": [
+            {
+              "name": "twine"
+            },
+            {
+              "name": "thread"
+            },
+            {
+              "name": "ring"
+            },
+            {
+              "name": "none"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-swatch",
+      "description": "A paint chip that shows a colour with its name and code, or a strip of several colours.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "One colour or a strip of several.",
+          "values": [
+            {
+              "name": "chip"
+            },
+            {
+              "name": "strip"
+            }
+          ]
+        },
+        {
+          "name": "name",
+          "description": "The name printed under the colour."
+        },
+        {
+          "name": "code",
+          "description": "The code printed under the name. It defaults to the colour itself."
+        },
+        {
+          "name": "colors",
+          "description": "The colours of a strip, separated by commas."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-date",
+      "description": "A calendar leaf for one date, written in the language of the reader.",
+      "attributes": [
+        {
+          "name": "date",
+          "description": "The date as YYYY-MM-DD. It defaults to today."
+        },
+        {
+          "name": "kind",
+          "description": "The kind of calendar.",
+          "values": [
+            {
+              "name": "leaf"
+            },
+            {
+              "name": "flip"
+            },
+            {
+              "name": "block"
+            }
+          ]
+        },
+        {
+          "name": "locale",
+          "description": "A language tag such as \"fr\" or \"hi-IN\". It defaults to the language of the page."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-stamp",
+      "description": "A postage stamp with perforated edges. It draws its own landscape, or shows an image or emoji you give it.",
+      "attributes": [
+        {
+          "name": "shape",
+          "description": "The proportions of the stamp.",
+          "values": [
+            {
+              "name": "portrait"
+            },
+            {
+              "name": "landscape"
+            },
+            {
+              "name": "square"
+            }
+          ]
+        },
+        {
+          "name": "value",
+          "description": "The price printed in the corner."
+        },
+        {
+          "name": "label",
+          "description": "The country or caption printed along the bottom."
+        },
+        {
+          "name": "cancelled",
+          "description": "Prints wavy postmark lines across the stamp.",
+          "valueSet": "v"
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-ink",
+      "description": "A rubber-stamp impression with worn, uneven ink. It blends into the paper underneath.",
+      "attributes": [
+        {
+          "name": "shape",
+          "description": "The outline of the stamp.",
+          "values": [
+            {
+              "name": "box"
+            },
+            {
+              "name": "pill"
+            },
+            {
+              "name": "oval"
+            },
+            {
+              "name": "bare"
+            },
+            {
+              "name": "round"
+            },
+            {
+              "name": "postmark"
+            }
+          ]
+        },
+        {
+          "name": "wear",
+          "description": "How much of the ink is missing.",
+          "values": [
+            {
+              "name": "none"
+            },
+            {
+              "name": "light"
+            },
+            {
+              "name": "medium"
+            },
+            {
+              "name": "heavy"
+            }
+          ]
+        },
+        {
+          "name": "top",
+          "description": "Words that follow the top of a round stamp."
+        },
+        {
+          "name": "bottom",
+          "description": "Words that follow the bottom of a round stamp."
+        },
+        {
+          "name": "double",
+          "description": "Adds a second, thinner outline inside the first.",
+          "valueSet": "v"
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-envelope",
+      "description": "An envelope that opens when it is clicked and slides its letter out.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The paper of the envelope.",
+          "values": [
+            {
+              "name": "classic"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "airmail"
+            },
+            {
+              "name": "vellum"
+            },
+            {
+              "name": "ink"
+            }
+          ]
+        },
+        {
+          "name": "open",
+          "description": "Whether the envelope is open.",
+          "valueSet": "v"
+        },
+        {
+          "name": "label",
+          "description": "The name read to screen readers."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-ticket",
+      "description": "A ticket with notched corners and a stub. The stub can be torn off with a click.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The kind of ticket.",
+          "values": [
+            {
+              "name": "admit"
+            },
+            {
+              "name": "raffle"
+            },
+            {
+              "name": "boarding"
+            },
+            {
+              "name": "coupon"
+            },
+            {
+              "name": "transit"
+            },
+            {
+              "name": "stub"
+            },
+            {
+              "name": "receipt"
+            }
+          ]
+        },
+        {
+          "name": "number",
+          "description": "A serial number printed on the stub."
+        },
+        {
+          "name": "barcode",
+          "description": "Prints a barcode drawn from the seed.",
+          "valueSet": "v"
+        },
+        {
+          "name": "tearable",
+          "description": "Lets people tear the stub off.",
+          "valueSet": "v"
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-button",
+      "description": "A real button with keyboard focus and form support. Give it an href and it becomes a link.",
+      "attributes": [
+        {
+          "name": "look",
+          "description": "What the button is made of.",
+          "values": [
+            {
+              "name": "paper"
+            },
+            {
+              "name": "tape"
+            },
+            {
+              "name": "sticker"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "tag"
+            },
+            {
+              "name": "label"
+            },
+            {
+              "name": "ticket"
+            },
+            {
+              "name": "note"
+            },
+            {
+              "name": "ribbon"
+            },
+            {
+              "name": "badge"
+            }
+          ]
+        },
+        {
+          "name": "size",
+          "description": "The size of the button.",
+          "values": [
+            {
+              "name": "sm"
+            },
+            {
+              "name": "md"
+            },
+            {
+              "name": "lg"
+            }
+          ]
+        },
+        {
+          "name": "type",
+          "description": "What the button does inside a form.",
+          "values": [
+            {
+              "name": "button"
+            },
+            {
+              "name": "submit"
+            },
+            {
+              "name": "reset"
+            }
+          ]
+        },
+        {
+          "name": "disabled",
+          "description": "Stops the button from being pressed.",
+          "valueSet": "v"
+        },
+        {
+          "name": "href",
+          "description": "An address. With one, the button is a link."
+        },
+        {
+          "name": "target",
+          "description": "Where the link opens."
+        },
+        {
+          "name": "rel",
+          "description": "The relationship of the link."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-board",
+      "description": "A surface that arranges its children and keeps loose pieces inside its edges.",
+      "attributes": [
+        {
+          "name": "surface",
+          "description": "What the board is made of.",
+          "values": [
+            {
+              "name": "none"
+            },
+            {
+              "name": "cork"
+            },
+            {
+              "name": "mat"
+            },
+            {
+              "name": "grid"
+            },
+            {
+              "name": "dots"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "linen"
+            },
+            {
+              "name": "pegboard"
+            },
+            {
+              "name": "felt"
+            },
+            {
+              "name": "chalk"
+            },
+            {
+              "name": "whiteboard"
+            },
+            {
+              "name": "wood"
+            },
+            {
+              "name": "blueprint"
+            },
+            {
+              "name": "denim"
+            }
+          ]
+        },
+        {
+          "name": "layout",
+          "description": "How the children are arranged.",
+          "values": [
+            {
+              "name": "free"
+            },
+            {
+              "name": "scatter"
+            },
+            {
+              "name": "fan"
+            },
+            {
+              "name": "stack"
+            },
+            {
+              "name": "row"
+            },
+            {
+              "name": "wall"
+            }
+          ]
+        },
+        {
+          "name": "frame",
+          "description": "A frame around the board.",
+          "values": [
+            {
+              "name": "none"
+            },
+            {
+              "name": "wood"
+            },
+            {
+              "name": "white"
+            },
+            {
+              "name": "black"
+            },
+            {
+              "name": "metal"
+            }
+          ]
+        },
+        {
+          "name": "height",
+          "description": "The height as a CSS size."
+        },
+        {
+          "name": "loose",
+          "description": "Makes every child a loose piece.",
+          "valueSet": "v"
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-string",
+      "description": "A sagging line of string that hangs its children from pegs, pins, clips or tape.",
+      "attributes": [
+        {
+          "name": "sag",
+          "description": "How far the middle of the string drops, in pixels."
+        },
+        {
+          "name": "pegs",
+          "description": "What holds each piece on the string.",
+          "values": [
+            {
+              "name": "peg"
+            },
+            {
+              "name": "pin"
+            },
+            {
+              "name": "clip"
+            },
+            {
+              "name": "tape"
+            },
+            {
+              "name": "none"
+            }
+          ]
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-bunting",
+      "description": "A string of paper flags. Give it text and it prints one letter on each flag.",
+      "attributes": [
+        {
+          "name": "text",
+          "description": "The words to spell out, one letter to a flag."
+        },
+        {
+          "name": "count",
+          "description": "The number of flags when there is no text."
+        },
+        {
+          "name": "shape",
+          "description": "The shape of each flag.",
+          "values": [
+            {
+              "name": "triangle"
+            },
+            {
+              "name": "swallowtail"
+            },
+            {
+              "name": "square"
+            },
+            {
+              "name": "round"
+            }
+          ]
+        },
+        {
+          "name": "colors",
+          "description": "The colours to repeat, separated by commas."
+        },
+        {
+          "name": "sag",
+          "description": "How far the middle of the string drops, in pixels."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-confetti",
+      "description": "A scatter of paper confetti that lands in the same place on every visit.",
+      "attributes": [
+        {
+          "name": "shape",
+          "description": "The shape of the pieces.",
+          "values": [
+            {
+              "name": "dots"
+            },
+            {
+              "name": "stars"
+            },
+            {
+              "name": "hearts"
+            },
+            {
+              "name": "strips"
+            },
+            {
+              "name": "mix"
+            }
+          ]
+        },
+        {
+          "name": "count",
+          "description": "The number of pieces."
+        },
+        {
+          "name": "colors",
+          "description": "The colours to use, separated by commas."
+        },
+        {
+          "name": "cover",
+          "description": "Spreads the confetti across the whole parent instead of taking up its own space.",
+          "valueSet": "v"
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc-mark",
+      "description": "A stain or mark left on the desk. Each one is drawn from the seed and blends into what is underneath.",
+      "attributes": [
+        {
+          "name": "kind",
+          "description": "The kind of mark.",
+          "values": [
+            {
+              "name": "coffee"
+            },
+            {
+              "name": "water"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "splatter"
+            },
+            {
+              "name": "smudge"
+            },
+            {
+              "name": "fingerprint"
+            },
+            {
+              "name": "burn"
+            },
+            {
+              "name": "crease"
+            },
+            {
+              "name": "residue"
+            }
+          ]
+        },
+        {
+          "name": "length",
+          "description": "The length of a crease or a strip of tape residue, as a CSS size."
+        },
+        {
+          "name": "seed",
+          "description": "Any text. The same seed always draws the same edges, tilt and wear, so a page looks the same on every visit."
+        },
+        {
+          "name": "tilt",
+          "description": "A lean in degrees, or \"auto\" to let the seed choose a small one."
+        },
+        {
+          "name": "color",
+          "description": "A colour from the palette, or any CSS colour.",
+          "values": [
+            {
+              "name": "white"
+            },
+            {
+              "name": "cream"
+            },
+            {
+              "name": "butter"
+            },
+            {
+              "name": "lemon"
+            },
+            {
+              "name": "peach"
+            },
+            {
+              "name": "coral"
+            },
+            {
+              "name": "rose"
+            },
+            {
+              "name": "blush"
+            },
+            {
+              "name": "lilac"
+            },
+            {
+              "name": "sky"
+            },
+            {
+              "name": "denim"
+            },
+            {
+              "name": "mint"
+            },
+            {
+              "name": "sage"
+            },
+            {
+              "name": "forest"
+            },
+            {
+              "name": "sand"
+            },
+            {
+              "name": "kraft"
+            },
+            {
+              "name": "clay"
+            },
+            {
+              "name": "red"
+            },
+            {
+              "name": "ink"
+            },
+            {
+              "name": "graphite"
+            },
+            {
+              "name": "gold"
+            },
+            {
+              "name": "silver"
+            }
+          ]
+        },
+        {
+          "name": "loose",
+          "description": "Lets people pick the piece up, throw it and watch it settle.",
+          "valueSet": "v"
+        },
+        {
+          "name": "lift",
+          "description": "Raises the piece a little when the pointer is over it.",
+          "valueSet": "v"
+        },
+        {
+          "name": "enter",
+          "description": "Plays an entrance the first time the piece scrolls into view.",
+          "values": [
+            {
+              "name": "drop"
+            },
+            {
+              "name": "slap"
+            },
+            {
+              "name": "slide"
+            },
+            {
+              "name": "peel"
+            },
+            {
+              "name": "unroll"
+            },
+            {
+              "name": "stamp"
+            },
+            {
+              "name": "fade"
+            }
+          ]
+        },
+        {
+          "name": "at",
+          "description": "Sticks the piece to an edge or corner of the piece it sits inside.",
+          "values": [
+            {
+              "name": "top"
+            },
+            {
+              "name": "bottom"
+            },
+            {
+              "name": "left"
+            },
+            {
+              "name": "right"
+            },
+            {
+              "name": "top-left"
+            },
+            {
+              "name": "top-right"
+            },
+            {
+              "name": "bottom-left"
+            },
+            {
+              "name": "bottom-right"
+            },
+            {
+              "name": "center"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
