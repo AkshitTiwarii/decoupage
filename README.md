@@ -1,4 +1,23 @@
-# Decoupage
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Decoupage. Paper pieces for the web." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/decoupage"><img alt="npm version" src="https://img.shields.io/npm/v/decoupage?style=flat-square&labelColor=15463a&color=f6c445"></a>
+  <a href="https://www.npmjs.com/package/decoupage"><img alt="npm downloads per month" src="https://img.shields.io/npm/dm/decoupage?style=flat-square&labelColor=15463a&color=f6c445"></a>
+  <a href="https://bundlephobia.com/package/decoupage"><img alt="minified and gzipped size" src="https://img.shields.io/bundlephobia/minzip/decoupage?style=flat-square&labelColor=15463a&color=f6c445&label=min%2Bgzip"></a>
+  <a href="https://github.com/AkshitTiwarii/decoupage/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-f6c445?style=flat-square&labelColor=15463a"></a>
+  <a href="https://github.com/AkshitTiwarii/decoupage/tree/main/types"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-f6c445?style=flat-square&labelColor=15463a&logo=typescript&logoColor=white"></a>
+  <a href="https://github.com/AkshitTiwarii/decoupage/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/decoupage?style=flat-square&labelColor=15463a&color=f6c445"></a>
+  <a href="https://github.com/AkshitTiwarii/decoupage/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/AkshitTiwarii/decoupage?style=flat-square&labelColor=15463a&color=f6c445&logo=github&logoColor=white"></a>
+  <a href="https://github.com/sponsors/AkshitTiwarii"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/sponsor-%E2%99%A5-f6c445?style=flat-square&labelColor=15463a&logo=githubsponsors&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/decoupage"><b>npm</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/AkshitTiwarii/decoupage/issues"><b>Issues</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/sponsors/AkshitTiwarii"><b>Sponsor</b></a>
+</p>
 
 Paper pieces for the web.
 
@@ -206,6 +225,10 @@ npm install
 npm run build   # bundles, types and editor data
 npm test        # renders all 305 pieces and checks them
 ```
+
+## Support
+
+If Decoupage adds a little paper to your interface, you can support the work by [sponsoring me on GitHub](https://github.com/sponsors/AkshitTiwarii). A star on this repository also helps other people find it, and bug reports and ideas are welcome in the [issues](https://github.com/AkshitTiwarii/decoupage/issues).
 
 ## Licence
 
