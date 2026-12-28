@@ -19,4 +19,4 @@ export * from './elements/board.js';
 export * from './elements/mark.js';
 export * from './elements/extras.js';
 
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.1';

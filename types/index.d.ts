@@ -23,7 +23,10 @@ export interface CommonAttributes {
   at?: 'top' | 'bottom' | 'left' | 'right' | 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right' | 'center';
 }
 
-/** The base class of every piece. Extend it to make a piece of your own. */
+/** The base class of every piece. Extend it to make a piece of your own.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export class DcElement extends HTMLElement {
   /** Attribute names and their defaults. A null default marks a boolean attribute. */
   static props: Record<string, string | null>;

@@ -29,7 +29,10 @@ export type Anchor = ${union(COMMON.find((a) => a.name === 'at').values)};
 export interface CommonAttributes {
 ${attrLines(COMMON)}}
 
-/** The base class of every piece. Extend it to make a piece of your own. */
+/** The base class of every piece. Extend it to make a piece of your own.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export class DcElement extends HTMLElement {
   /** Attribute names and their defaults. A null default marks a boolean attribute. */
   static props: Record<string, string | null>;

@@ -3,7 +3,8 @@ import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { gzipSync } from 'node:zlib';
 
 await mkdir('dist', { recursive: true });
-const shared = { bundle: true, target: 'es2020', logLevel: 'warning', legalComments: 'none' };
+const banner = { js: '/*! decoupage | MIT License | Akshit Tiwari (https://akshittiwari.cv) */' };
+const shared = { banner, bundle: true, target: 'es2020', logLevel: 'warning', legalComments: 'none' };
 
 await build({ ...shared, entryPoints: ['src/index.js'], format: 'esm', outfile: 'dist/decoupage.js' });
 await build({ ...shared, entryPoints: ['src/index.js'], format: 'esm', minify: true, outfile: 'dist/decoupage.min.js' });
@@ -16,7 +17,7 @@ await writeFile('dist/react.js', (await readFile('dist/react.js', 'utf8')).repla
 const { GROUPS, ELEMENTS, COMMON, CATALOGUE, TAGS, COUNTS } = await import('../src/meta.js');
 // dist/meta.js is plain data, so importing it never registers an element twice.
 const data = { GROUPS, COMMON, ELEMENTS, TAGS, CATALOGUE, COUNTS };
-await writeFile('dist/meta.js', Object.entries(data).map(([k, v]) => `export const ${k} = ${JSON.stringify(v)};`).join('\n') + '\n');
+await writeFile('dist/meta.js', banner.js + '\n' + Object.entries(data).map(([k, v]) => `export const ${k} = ${JSON.stringify(v)};`).join('\n') + '\n');
 const attrDoc = (a) => ({
   name: a.name,
   description: a.about,

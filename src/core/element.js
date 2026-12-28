@@ -73,6 +73,10 @@ const COMMON = ['seed', 'tilt', 'loose', 'lift', 'enter', 'at', 'color'];
 const Base = globalThis.HTMLElement || class {};
 let ro;
 
+/** Build paper notes, tape and stamps with custom elements.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export class DcElement extends Base {
   /** Attribute names and their defaults. */
   static props = {};

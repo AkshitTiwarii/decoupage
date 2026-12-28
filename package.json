@@ -1,6 +1,6 @@
 {
   "name": "decoupage",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Paper pieces for the web. Tape, sticky notes, instant photos, stamps, tickets and 300 more ready-made scrapbook pieces as framework-free web components.",
   "type": "module",
   "main": "./dist/decoupage.js",
@@ -34,7 +34,8 @@
     "html-data.json",
     "README.md",
     "CHANGELOG.md",
-    "LICENSE"
+    "LICENSE",
+    "llms.txt"
   ],
   "sideEffects": true,
   "customElements": "custom-elements.json",
@@ -44,24 +45,22 @@
     "prepublishOnly": "npm run build && npm test"
   },
   "keywords": [
-    "scrapbook",
     "web-components",
     "custom-elements",
     "paper",
-    "washi-tape",
-    "sticky-note",
-    "polaroid",
-    "sticker",
-    "handmade",
-    "collage",
+    "stickers",
     "ui",
-    "css",
+    "collage",
     "react",
-    "vue",
-    "svelte",
-    "zero-dependency"
+    "animation",
+    "zero-dependency",
+    "akshittiwari"
   ],
-  "author": "Akshit Tiwari (https://akshittiwari.cv)",
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
   "license": "MIT",
   "peerDependencies": {
     "react": ">=18"
@@ -82,5 +81,15 @@
   "bugs": {
     "url": "https://github.com/AkshitTiwarii/decoupage/issues"
   },
-  "homepage": "https://github.com/AkshitTiwarii/decoupage#readme"
+  "homepage": "https://decoupage.akshittiwari.cv",
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ]
 }

@@ -1,0 +1,46 @@
+# decoupage
+
+> Add paper notes, tape and stamps to a page with custom elements.
+
+Zero direct runtime dependencies. Peers: react >=18 (optional).
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte. Entry points: decoupage/react.
+
+## Install
+
+```sh
+npm install decoupage
+```
+
+## Quick start
+
+```js
+import 'decoupage';
+document.body.insertAdjacentHTML('beforeend', '<dc-note color="lemon">Call Sam</dc-note>');
+```
+
+## API
+
+Import once in a browser to register the custom elements. <dc-note color="lemon" tilt="auto">…</dc-note> accepts HTML children. See types/index.d.ts for per-tag attributes.
+
+```ts
+export interface NoteAttributes extends CommonAttributes {
+  kind?: 'sticky' | 'lined' | 'grid' | 'dot' | 'index' | 'memo';
+  curl?: 'soft' | 'corner' | 'lifted' | 'none';
+}
+export interface CommonAttributes {
+  seed?: string | number;
+  tilt?: string | number;
+  color?: 'white' | 'cream' | 'butter' | 'lemon' | 'peach' | 'coral' | 'rose' | 'blush' | 'lilac' | 'sky' | 'denim' | 'mint' | 'sage' | 'forest' | 'sand' | 'kraft' | 'clay' | 'red' | 'ink' | 'graphite' | 'gold' | 'silver' | (string & {});
+  loose?: boolean;
+  lift?: boolean;
+  enter?: 'drop' | 'slap' | 'slide' | 'peel' | 'unroll' | 'stamp' | 'fade';
+  at?: 'top' | 'bottom' | 'left' | 'right' | 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right' | 'center';
+}
+```
+
+## Links
+
+- [Playground and docs](https://decoupage.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/decoupage)
+- [Akshit Tiwari](https://akshittiwari.cv)
