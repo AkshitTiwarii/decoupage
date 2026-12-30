@@ -44,3 +44,5 @@ export interface CommonAttributes {
 - [Playground and docs](https://decoupage.akshittiwari.cv)
 - [GitHub](https://github.com/AkshitTiwarii/decoupage)
 - [Akshit Tiwari](https://akshittiwari.cv)
+
+[Canonical documentation](https://akshittiwari.cv/libraries/decoupage) · [Community showcase](https://akshittiwari.cv/showcase)

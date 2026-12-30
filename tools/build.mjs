@@ -3,7 +3,8 @@ import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { gzipSync } from 'node:zlib';
 
 await mkdir('dist', { recursive: true });
-const banner = { js: '/*! decoupage | MIT License | Akshit Tiwari (https://akshittiwari.cv) */' };
+const { name: packageName, version: packageVersion } = JSON.parse((await import('node:fs')).readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+const banner = { js: `/*! ${packageName} v${packageVersion} | MIT License | https://akshittiwari.cv */` };
 const shared = { banner, bundle: true, target: 'es2020', logLevel: 'warning', legalComments: 'none' };
 
 await build({ ...shared, entryPoints: ['src/index.js'], format: 'esm', outfile: 'dist/decoupage.js' });

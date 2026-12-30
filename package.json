@@ -24,7 +24,11 @@
     "./global": "./dist/decoupage.global.js",
     "./custom-elements.json": "./custom-elements.json",
     "./html-data.json": "./html-data.json",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./credit": {
+      "types": "./credit.d.mts",
+      "default": "./credit.mjs"
+    }
   },
   "files": [
     "dist",
@@ -35,7 +39,9 @@
     "README.md",
     "CHANGELOG.md",
     "LICENSE",
-    "llms.txt"
+    "llms.txt",
+    "credit.mjs",
+    "credit.d.mts"
   ],
   "sideEffects": true,
   "customElements": "custom-elements.json",
@@ -59,7 +65,7 @@
   "author": {
     "name": "Akshit Tiwari",
     "email": "akshittiwari29@gmail.com",
-    "url": "https://akshittiwari.cv"
+    "url": "https://akshittiwari.cv/libraries/decoupage"
   },
   "license": "MIT",
   "peerDependencies": {
@@ -81,7 +87,7 @@
   "bugs": {
     "url": "https://github.com/AkshitTiwarii/decoupage/issues"
   },
-  "homepage": "https://decoupage.akshittiwari.cv",
+  "homepage": "https://akshittiwari.cv/libraries/decoupage",
   "funding": [
     {
       "type": "github",
@@ -89,7 +95,7 @@
     },
     {
       "type": "individual",
-      "url": "https://akshittiwari.cv"
+      "url": "https://akshittiwari.cv/libraries/decoupage"
     }
   ]
 }
